@@ -3,3 +3,6 @@ sidekick
 dist/
 *.test
 .idea/
+.code-review-graph/
+graphify-out/
+*.log
